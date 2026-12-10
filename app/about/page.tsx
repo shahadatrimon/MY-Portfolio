@@ -176,7 +176,7 @@ export default function AboutPage() {
             </h1>
 
             <h2 className="mt-6 text-xl font-semibold text-[#14213D] sm:text-2xl">
-              Software Engineer & Web Developer
+               Computer Science & Engineering Student | AI/ML Researcher | UI/UX Designer | Graphic Designer | Data Visualization Specialist | Dashboard Designer | Computer Vision | Explainable AI (XAI) | Python Developer | Frontend & Backend Developer | Web Designer & Developer | Typography Enthusiast | Open to Internships & Collaborations|
             </h2>
 
             <p className="mt-3 max-w-2xl text-base font-semibold leading-8 text-[#2454E6]">
@@ -234,7 +234,7 @@ export default function AboutPage() {
 
               <div className="mt-5 grid grid-cols-3 gap-3 border-t border-[#14213D]/10 pt-5">
                 <div>
-                  <strong className="block text-2xl text-[#14213D]">3.50</strong>
+                  <strong className="block text-2xl text-[#14213D]">Awaiting</strong>
                   <span className="text-[9px] font-bold tracking-wider text-[#78849A]">CGPA</span>
                 </div>
                 <div>
