@@ -1,0 +1,16 @@
+ABOUT SECTION UPDATE - SHAHADAT HOSSEN RIMON
+
+এই ZIP-এ শুধু দুটি ফাইল আছে:
+1) app/about/page.tsx
+2) app/globals.css
+
+কীভাবে Update করবেন:
+1. VS Code-এ চলমান Terminal-এ Ctrl + C চাপুন।
+2. ZIP Extract করুন।
+3. Extract করা app ফোল্ডারের ভেতরের about/page.tsx ফাইলটি আপনার Project-এর app/about/page.tsx ফাইলের জায়গায় Copy করে Replace করুন।
+4. Extract করা app/globals.css ফাইলটি আপনার Project-এর app/globals.css ফাইলের জায়গায় Copy করে Replace করুন।
+5. data/site.ts, public/profile-photo.png অথবা অন্য কোনো ফাইল Replace করবেন না। এতে আপনার বর্তমান Profile Photo configuration অক্ষত থাকবে।
+6. VS Code Terminal-এ Project root থেকে চালান: npm.cmd run dev
+7. Browser-এ http://localhost:3000/about খুলে দেখুন।
+
+এই আপডেটে About page-এর design/content এবং প্রয়োজনীয় CSS যোগ করা হয়েছে। কোনো নতুন npm package লাগবে না।

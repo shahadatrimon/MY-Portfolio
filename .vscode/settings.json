@@ -1,0 +1,12 @@
+{
+  "explorer.compactFolders": false,
+  "explorer.excludeGitIgnore": false,
+  "explorer.autoReveal": true,
+  "explorer.openEditors.visible": 0,
+  "explorer.fileNesting.enabled": false,
+  "files.exclude": {
+    "**/.git": false,
+    "**/.next": true,
+    "**/node_modules": true
+  }
+}
