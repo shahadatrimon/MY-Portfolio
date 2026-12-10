@@ -1,5 +1,6 @@
+
 export const siteConfig = {
-  name: "Shahadat Hossen Rimon",
+  name: "MD Remon",
   initials: "SHR",
   // Add your own image to public/profile-photo.png, then change this to "/profile-photo.png".
   // Leave empty to show the built-in initials placeholder.
